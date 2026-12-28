@@ -39,7 +39,7 @@
     "eslint-plugin-vue": "^10.12.1",
     "oxlint": "^1.94.0",
     "prettier": "^3.10.1",
-    "sass": "^1.108.2",
+    "sass": "^2.0.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "vite": "^8.3.8",
     "vue-tsc": "^3.3.14"
